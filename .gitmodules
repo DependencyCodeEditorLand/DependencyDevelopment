@@ -1,4 +1,5 @@
 [submodule "Dependency"]
 	path = Dependency
 	url = ssh://git@github.com/DependencyCodeEditorLand/DependencyDevelopmentDependency.git
+	ignore = all
 	branch = Current
