@@ -3,3 +3,6 @@
 	url = ssh://git@github.com/DependencyCodeEditorLand/DependencyDevelopmentDependency.git
 	ignore = all
 	branch = Current
+[submodule "rowan"]
+	path = rowan
+	url = ssh://git@github.com/DependencyCodeEditorLand/rowan.git
